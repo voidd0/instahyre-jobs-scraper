@@ -1,0 +1,109 @@
+[
+  {
+    "jobId": 447614,
+    "searchTerm": "python",
+    "title": "Python Developer",
+    "internship": false,
+    "company": "TopDoc",
+    "companyId": 50756,
+    "companyTagline": "A leading technology-enabled healthcare platform",
+    "companyFounded": 2000,
+    "companyEmployees": "0-10",
+    "companyAbout": "TopDoc is a US-based healthcare platform that simplifies the patient experience by offering a centralized app for managing medical care by connecting patients with top doctors across over 200+ specialties.",
+    "companyLogo": "https://media.instahyre.com/images/profile/base/employer/50756/0f0a558f79/Screenshot_2025-04-22_at_6.05.54PM.webp",
+    "companyWebsite": "https://topdoc.com/",
+    "locations": [
+      "Bangalore"
+    ],
+    "location": "Bangalore",
+    "remote": false,
+    "regions": [
+      "Karnataka"
+    ],
+    "country": "India",
+    "skills": [
+      "Backend",
+      "FastAPI",
+      "Python"
+    ],
+    "experienceMin": 4,
+    "experienceMax": 8,
+    "experienceText": "4-8 Years",
+    "employmentType": "FULL_TIME",
+    "postedDate": "2026-10-21",
+    "descriptionText": "We are looking for a hands-on Python Developer with strong backend development skills and a keen interest in Artificial Intelligence to join our growing team in Bangalore. The ideal candidate will have 4-7 years of overall software development experience, including at least 4...",
+    "url": "https://www.instahyre.com/job-447614-python-developer-at-topdoc-bangalore/",
+    "scrapedAt": "2026-11-03T02:41:20Z"
+  },
+  {
+    "jobId": 441980,
+    "searchTerm": "python",
+    "title": "Python Developer",
+    "internship": false,
+    "company": "Nineleaps",
+    "companyId": 5003,
+    "companyTagline": "We build high performance solutions",
+    "companyFounded": 2014,
+    "companyEmployees": "200-500",
+    "companyAbout": "Nineleaps builds web, mobile, big data and analytics applications, helping companies solve technical challenges and improve end-user experiences.",
+    "companyLogo": "https://media.instahyre.com/images/profile/base/employer/5003/dcac758458/nineleaps.webp",
+    "companyWebsite": "https://www.nineleaps.com/",
+    "locations": [
+      "Bangalore"
+    ],
+    "location": "Bangalore",
+    "remote": false,
+    "regions": [
+      "Karnataka"
+    ],
+    "country": "India",
+    "skills": [
+      "Python"
+    ],
+    "experienceMin": 6,
+    "experienceMax": 8,
+    "experienceText": "6-8 Years",
+    "employmentType": "FULL_TIME",
+    "postedDate": "2026-09-04",
+    "descriptionText": "We are looking for an experienced Python Developer to design, develop, and maintain scalable backend applications and APIs.\n\nResponsibilities:\n\n- Develop and maintain backend applications using Python.\n- Build and integrate REST APIs using frameworks like FastAPI, Flask, or Dj...",
+    "url": "https://www.instahyre.com/job-441980-python-developer-at-nineleaps-2-bangalore/",
+    "scrapedAt": "2026-11-03T02:41:21Z"
+  },
+  {
+    "jobId": 433344,
+    "searchTerm": "python",
+    "title": "Python Developer",
+    "internship": false,
+    "company": "Big Assets Infra",
+    "companyId": 53913,
+    "companyTagline": "Legacy of trust",
+    "companyFounded": 2021,
+    "companyEmployees": "50-200",
+    "companyAbout": "Big Assets Infra is a real estate advisory firm that helps clients buy, sell, lease, and invest in residential and commercial properties, offering property listings, investment guidance, and transaction support.",
+    "companyLogo": "https://media.instahyre.com/images/profile/base/employer/53913/611582a1a2/bigassets_infra_logo.webp",
+    "companyWebsite": "https://bigassetsinfra.com/",
+    "locations": [
+      "Bangalore"
+    ],
+    "location": "Bangalore",
+    "remote": false,
+    "regions": [
+      "Karnataka"
+    ],
+    "country": "India",
+    "skills": [
+      "python",
+      "Django",
+      "fastapi",
+      "flask"
+    ],
+    "experienceMin": 2,
+    "experienceMax": 3,
+    "experienceText": "2-3 Years",
+    "employmentType": "FULL_TIME",
+    "postedDate": "2026-07-14",
+    "descriptionText": "Requirements:\n\n- 2-4 years of experience in Backend Python development.\n- Strong proficiency in Python, FastAPI, and Flask.\n- Experience building and consuming REST APIs.\n- Hands-on experience with PostgreSQL/MySQL and ORMs (SQLAlchemy preferred).\n- Familiarity with Git, Docke...",
+    "url": "https://www.instahyre.com/job-433344-python-developer-at-big-assets-infra-bangalore/",
+    "scrapedAt": "2026-11-03T02:41:22Z"
+  }
+]
